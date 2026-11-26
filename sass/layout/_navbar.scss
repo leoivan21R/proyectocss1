@@ -1,0 +1,20 @@
+nav.principalNav {
+  position: relative;
+  z-index: 999;
+  ul {
+    @include reset-list();
+    gap: 50px;
+    li:last-child {
+      margin-left: -42px;
+    }
+    a {
+      color: $darkBlue;
+      font-weight: 300;
+      text-decoration: none;
+      &:hover {
+        color: $grey2;
+        position: relative;
+      }
+    }
+  }
+}

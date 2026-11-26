@@ -1,0 +1,29 @@
+header {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__login {
+  ul {
+    @include reset-list();
+    gap: 15px;
+    a {
+      text-decoration: none;
+      position: relative;
+      z-index: 999;
+    }
+    .signin {
+      color: $darkBlue;
+      &:hover {
+        color: $white;
+      }
+    }
+    .bag {
+      img {
+        width: 25px;
+      }
+    }
+  }
+}

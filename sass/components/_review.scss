@@ -1,0 +1,25 @@
+.review {
+  width: 50%;
+  font-size: 16px;
+  position: absolute;
+  &__cat1 {
+    display: inline-block;
+    padding: 15px 30px;
+    width: 400px;
+    background-color: $white B2;
+    padding-bottom: 20px;
+    border-radius: 25px;
+    height: 8px;
+    right: -1000px;
+  }
+  &__cat2 {
+    display: inline-block;
+    padding: 15px 30px;
+    width: 400px;
+    background-color: $white B2;
+    padding-bottom: 20px;
+    border-radius: 25px;
+    height: 8px;
+    right: -1000px;
+  }
+}
